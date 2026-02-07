@@ -33,6 +33,12 @@ class ExeEditor
 
         // List of domains to replace
         $domainsToReplace = [];
+
+        $domainsToReplace[] = "tibia1.cipsoft.com";
+        $domainsToReplace[] = "tibia2.cipsoft.com";
+        $domainsToReplace[] = "server.tibia.com";
+        $domainsToReplace[] = "server2.tibia.com";
+
         for ($i = 1; $i <= 5; $i++) {
             $domainsToReplace[] = "login0" . $i . ".tibia.com";
             $domainsToReplace[] = "tibia0" . $i . ".cipsoft.com";
